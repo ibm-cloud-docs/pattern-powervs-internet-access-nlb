@@ -1,0 +1,24 @@
+toc:
+  properties:
+    subcollection: pattern-powervs-internet-access-nlb
+    href: /docs/pattern-powervs-internet-access-nlb
+    path: pattern-powervs-internet-access-nlb
+    audience: solution
+    category: solution_docs
+    content-type: deployment
+    deployable: false
+    description: Step-by-step deployment guide for enabling internet connectivity from a PowerVS workspace using a Private Network Load Balancer with Routing Mode and Public Address Ranges.
+    label: Outbound & Inbound Internet Access via VPC Network Load Balancer
+  entries:
+  - navgroup:
+      id: overview
+      topics:
+      - overview.md
+  - navgroup:
+      id: architecture
+      topics:
+      - reference-architecture.md
+  - navgroup:
+      id: deploy
+      topics:
+      - deploy.md

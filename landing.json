@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "title": "Outbound and Inbound Internet Access for PowerVS workspace",
+  "introduction": "Step-by-step deployment guide for enabling internet connectivity from a PowerVS workspace using a Private Network Load Balancer with Routing Mode and Public Address Ranges.",
+  "section_topics": {
+    "links": [
+      {
+        "title": "Overview",
+        "href": "/docs/overview?topic=overview-get-started-checklist"
+      },
+      {
+        "title": "Architecture details",
+        "href": "/docs/overview?topic=overview-get-started-checklist"
+      },
+      {
+        "title": "Deployment Guide",
+        "href": "/docs/overview?topic=overview-get-started-checklist"
+      }
+    ]
+  }
+}
