@@ -6,15 +6,15 @@
     "links": [
       {
         "title": "Overview",
-        "href": "/docs/overview?topic=overview-get-started-checklist"
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-Overview"
       },
       {
         "title": "Architecture details",
-        "href": "/docs/overview?topic=overview-get-started-checklist"
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-architecture"
       },
       {
         "title": "Deployment Guide",
-        "href": "/docs/overview?topic=overview-get-started-checklist"
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-deploy"
       }
     ]
   }
