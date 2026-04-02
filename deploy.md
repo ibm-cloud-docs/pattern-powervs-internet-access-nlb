@@ -260,7 +260,9 @@ After completing all deployment steps, perform the following checks to validate 
 {: #caveats}
 
 Be aware of the following limitations and behavioral characteristics of this deployment pattern:
+
 **Asymmetric outbound addressing:** Traffic initiated from a PowerVS VSI does not egress using the Public Address Range IP. Outbound traffic uses the IP address of the Public Gateway attached to the VPC subnet. Only return traffic for connections initiated from the internet will use the PAR address.
+
 **Security Group configuration:** The security group for the NLB must be configured to allow traffic from both the PowerVS subnet direction (egress) and from the internet direction (ingress). The egress rule has been documented. Additional inbound rules should be added to match the specific ports and protocols required by the services hosted on the PowerVS VSIs.
 
 ## Notes and Considerations
