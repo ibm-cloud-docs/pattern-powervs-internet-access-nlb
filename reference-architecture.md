@@ -3,7 +3,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-01"
+lastupdated: "2026-04-02"
 
 keywords: # Not typically populated
 
@@ -40,7 +40,7 @@ This deployment covers two traffic directions:
 
 
 
-![Outbound (Egress) traffic](/images/outbound.svg "Egress architecture"){: caption="Egress architecture" caption-side="bottom"}
+![Outbound (Egress) traffic](/images/outbound.png "Egress architecture"){: caption="Egress architecture" caption-side="bottom"}{: external download="outbound.svg"}
 
 In the egresss architecture:
 - A PowerVS instance generates outbound traffic destined for the internet.
@@ -54,7 +54,7 @@ In the egresss architecture:
 
 
 
-![Inbound (Ingress) traffic](/images/in_and_out.svg "Ingress architecture"){: caption="Ingress architecture" caption-side="bottom"}
+![Inbound (Ingress) traffic](/images/in_and_out.png "Ingress architecture"){: caption="Ingress architecture" caption-side="bottom"}{: external download="in_and_out.svg"}
 
 In the ingresss architecture:
 - A Public Address Range (PAR) is bound to the VPC and zone hosting the NLB, providing a publicly routable IP address.
