@@ -62,5 +62,5 @@ In the ingresss architecture:
 - The VPC default routing table delegates PAR-destined traffic to the VPC for resolution.
 - A static route in the PowerVS workspace maps the PAR address to a specific PowerVS VSI.
 
-Traffic initiated from a PowerVS VSI does NOT egress using the Public Address Range IP. Outbound traffic uses the Public Gateway address. Only return traffic for inbound connections initiated from the internet uses the PAR address. See Section 7 for full caveats.
+Traffic initiated from a PowerVS VSI does NOT egress using the Public Address Range IP. Outbound traffic uses the Public Gateway address. Only return traffic for inbound connections initiated from the internet uses the PAR address. See Caveat Section in deployment section for more details.
 {: note}

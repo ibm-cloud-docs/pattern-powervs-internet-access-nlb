@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-01"
+lastupdated: "2026-04-02"
 
 keywords:
 
@@ -30,19 +30,19 @@ Complete the following steps to establish outbound internet access from PowerVS.
 {: #transit_vpc}
 
 Create a new VPC that will serve as the network hub for both inbound and outbound internet traffic for the PowerVS workspace. Keeping this VPC separate from workload VPCs simplifies routing and reduces the risk of address conflicts.
-•	Navigate to VPC Infrastructure > VPCs and select Create.
-•	Provide a descriptive name (e.g., powervs-internet-vpc).
-•	Uncheck Create a default prefix — prefixes will be created manually in the next step.
-•	(Optional) Under Default security group, enable Allow SSH and Allow ping to simplify initial troubleshooting.
-•	Accept the remaining defaults and create the VPC.
+- Navigate to VPC Infrastructure > VPCs and select Create.
+- Provide a descriptive name (e.g., powervs-internet-vpc).
+- Uncheck Create a default prefix — prefixes will be created manually in the next step.
+- (Optional) Under Default security group, enable Allow SSH and Allow ping to simplify initial troubleshooting.
+- Accept the remaining defaults and create the VPC.
 
 ### Create a VPC Address Prefix
 {: #vpc_cidr}
 
 Define a CIDR prefix for the subnet that will host the NLB. This prefix must be unique across all networks visible to the PowerVS Workspace to prevent routing conflicts once the Transit Gateway connection is established.
-•	In the newly created VPC, navigate to Address prefixes and select Create.
-•	Select any availability zone — only a single zone will be used throughout this deployment.
-•	Enter a CIDR block that does not overlap with the PowerVS network, other VPCs, or any on-premises networks reachable via Transit Gateway. Minimum prefix size: /28.
+- In the newly created VPC, navigate to Address prefixes and select Create.
+- Select any availability zone — only a single zone will be used throughout this deployment.
+- Enter a CIDR block that does not overlap with the PowerVS network, other VPCs, or any on-premises networks reachable via Transit Gateway. Minimum prefix size: /28.
 
 A /28 provides 16 addresses should be sufficient for the NLB. Increase range if additional capacity is anticipated.
 {: note}
@@ -51,11 +51,11 @@ A /28 provides 16 addresses should be sufficient for the NLB. Increase range if 
 {: #create_subnet}
 
 Create a subnet from the prefix defined above. The subnet will host the NLB and provide the path to the Public Gateway for internet egress.
-•	Navigate to Subnets and select Create.
-•	Associate the subnet with the VPC and zone chosen in "Create a VPC Address Prefix".
-•	Set the IP range to match the full prefix (use the entire prefix for simplicity).
-•	Check the box to attach a Public Gateway to the subnet — this is required for outbound internet access.
-•	Create the subnet.
+- Navigate to Subnets and select Create.
+- Associate the subnet with the VPC and zone chosen in "Create a VPC Address Prefix".
+- Set the IP range to match the full prefix (use the entire prefix for simplicity).
+- Check the box to attach a Public Gateway to the subnet — this is required for outbound internet access.
+- Create the subnet.
 
 ### Update the Security Group
 {: #update_sg}
@@ -65,15 +65,15 @@ Update the security group that the NLB will be placed in to allow traffic from t
 The security group for the NLB must be configured to allow traffic from both the PowerVS subnet direction (egress) and from the internet direction (ingress). The rule below covers the egress direction. Inbound security group rules should be added to match the specific services hosted on the PowerVS VSIs (e.g., TCP port 22 for SSH).
 {: note}
 
-•	Find the security group that the NLB is (or will be) in — this is the default security group for the created VPC.
-•	Open the security group and navigate to the Rules section.
-•	Select Create rule and configure it as follows:
-◦	(Optional) Provide a descriptive name for the rule.
-◦	Set the Protocol to ICMP-TCP-UDP to permit all traffic types.
-◦	Set the Source type to “IP or CIDR”.
-◦	Enter the CIDR range for the PowerVS subnet in the source IP/CIDR field.
-◦	Leave the Destination set to Any.
-•	Save the rule.
+- Find the security group that the NLB is (or will be) in — this is the default security group for the created VPC.
+- Open the security group and navigate to the Rules section.
+- Select Create rule and configure it as follows:
+- (Optional) Provide a descriptive name for the rule.
+- Set the Protocol to ICMP-TCP-UDP to permit all traffic types.
+- Set the Source type to “IP or CIDR”.
+- Enter the CIDR range for the PowerVS subnet in the source IP/CIDR field.
+- Leave the Destination set to Any.
+- Save the rule.
 
 This rule permits PowerVS servers within the specified subnet to reach any internet destination via the NLB and Public Gateway. Additional inbound rules should be created to allow internet-initiated traffic to reach hosted services on the PowerVS VSIs.
 {: note}
