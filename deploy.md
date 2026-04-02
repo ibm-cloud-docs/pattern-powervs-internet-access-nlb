@@ -159,12 +159,12 @@ A Local Transit Gateway connects the egress VPC to the PowerVS workspace within 
 #### Connection 2 — Egress VPC
 {: #conn2}
 
-•	Click Add Connection.
-•	Select VPC as the network type.
-•	Set the region to match the egress VPC region.
-•	Select the VPC created earlier.
-•	Accept the defaults for all remaining settings and create the Transit Gateway.
-•	Confirm both connections reach Active status before proceeding.
+- Click Add Connection.
+- Select VPC as the network type.
+- Set the region to match the egress VPC region.
+- Select the VPC created earlier.
+- Accept the defaults for all remaining settings and create the Transit Gateway.
+- Confirm both connections reach Active status before proceeding.
 
 
 ### Add a Secondary IP to PowerVS VSIs
