@@ -236,6 +236,7 @@ Static routes in the PowerVS workspace map each public IP address in the PAR to 
 {: #verify}
 
 After completing all deployment steps, perform the following checks to validate the configuration:
+
 ### Egress Verification
 {: #egress_verify}
 
