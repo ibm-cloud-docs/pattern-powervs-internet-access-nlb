@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "title": "Outbound and Inbound Internet Access for PowerVS workspace",
+  "introduction": "Step-by-step deployment guide for enabling internet connectivity from a PowerVS workspace using a Private Network Load Balancer with Routing Mode and Public Address Ranges.",
+  "section_topics": {
+    "links": [
+      {
+        "title": "Overview",
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-Overview"
+      },
+      {
+        "title": "Architecture details",
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-architecture"
+      },
+      {
+        "title": "Deployment Guide",
+        "href": "/docs/pattern-powervs-internet-access-nlb?topic=pattern-powervs-internet-access-nlb-deploy"
+      }
+    ]
+  }
+}
