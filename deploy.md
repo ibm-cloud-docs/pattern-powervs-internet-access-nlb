@@ -236,7 +236,9 @@ Static routes in the PowerVS workspace map each public IP address in the PAR to 
 {: #verify}
 
 After completing all deployment steps, perform the following checks to validate the configuration:
-**Egress Verification**
+### Egress Verification
+{: #egress_verify}
+
 - Confirm the Transit Gateway shows Active connections to both the PowerVS workspace and the VPC.
 - Verify that routes for the VPC prefix are visible in the PowerVS network routing table.
 - Verify that the 0.0.0.0/0 default route is being advertised from the VPC routing table back through the Transit Gateway to PowerVS.
@@ -244,7 +246,9 @@ After completing all deployment steps, perform the following checks to validate 
 - Confirm the security group rule created earlier is present and shows the correct PowerVS source CIDR.
 - From a PowerVS instance, attempt to reach a known external endpoint (e.g., ping 8.8.8.8 or curl https://example.com) to confirm outbound connectivity.
 
-**Ingress Verification**
+### Ingress Verification
+{: #ingress_verify}
+
 - Confirm the Public Address Range shows as Bound to the correct VPC and zone.
 - Verify the internet-ingress routing table has a route for the PAR CIDR pointing to the NLB.
 - Verify the VPC default routing table has a Delegate-VPC route for the PAR CIDR.
