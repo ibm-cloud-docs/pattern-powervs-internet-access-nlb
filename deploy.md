@@ -84,7 +84,7 @@ This rule permits PowerVS servers within the specified subnet to reach any inter
 The Private NLB with Routing Mode enabled acts as the centralized routing point for both inbound and outbound internet traffic. Routing mode ensures the NLB forwards packets transparently rather than performing its own source NAT.
 - Navigate to VPC Infrastructure > Load balancers and select Create.
 - Select Network Load Balancer (NLB) as the load balancer type.
-- et the Type to Private.
+- Set the Type to Private.
 - Enable Routing mode for VNFs.
 - Select the VPC and subnet created earlier.
 - Leave the following at their defaults for initial creation:
@@ -167,13 +167,6 @@ A Local Transit Gateway connects the egress VPC to the PowerVS workspace within 
 - Confirm both connections reach Active status before proceeding.
 
 
-### Add a Secondary IP to PowerVS VSIs
-{: #second_ip}
-
-For each PowerVS VSI that will have a Public Address Range address associated with it, the primary network interface must be configured with a secondary IP address. The secondary IP address should match the Public Address Range IP assigned to that server.
-- Log into the PowerVS server.
-- Configure the secondary IP address on the primary interface (OS specific configuration).
-- Repeat for each VSI that requires a Public Address Range IP address.
 
 ## Inbound Internet Access (Public Address Range)
 {: #ingress}
@@ -219,6 +212,17 @@ The VPC default routing table must be updated to delegate PAR-destined traffic t
 - Set the Destination CIDR to the PAR CIDR.
 - Set the Action to Delegate-VPC.
 - Save the route.
+
+
+### Add a Secondary IP to PowerVS VSIs
+{: #second_ip}
+
+For each PowerVS VSI that will have a Public Address Range address associated with it, the primary network interface must be configured with a secondary IP address. The secondary IP address should match the Public Address Range IP assigned to that server.
+- Log into the PowerVS server.
+- Configure the secondary IP address on the primary interface (OS specific configuration).
+
+Repeat for each VSI that requires a Public Address Range IP address.
+{: note}
 
 ### Add a Static Route in the PowerVS Workspace
 {: #static_route}
