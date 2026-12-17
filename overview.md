@@ -2,20 +2,17 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-01"
+lastupdated: "2026-12-17"
 
 keywords:
 
 subcollection: pattern-powervs-internet-access-nlb
 
-content-type: release-note
 
 ---
 
 
-
 {{site.data.keyword.attribute-definition-list}}
-
 
 
 # Guide to enable internet connectivity from PowerVS workspace

@@ -2,7 +2,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-02"
+lastupdated: "2026-12-17"
 
 keywords:
 
@@ -286,5 +286,5 @@ Be aware of the following limitations and behavioral characteristics of this dep
 - [IBM Cloud VPC documentation](/docs/vpc)
 - [IBM Cloud Transit Gateway documentation] https://cloud.ibm.com/docs/transit-gateway
 - [IBM Cloud Power Virtual Server documentation](/docs/power-iaas)
-- [IBM Cloud Public Address Ranges](/docs/vpc?topic=vpc-public-address-ranges)
+- [IBM Cloud Public Address Ranges](/docs/vpc?topic=vpc-about-par&interface=ui)
 - [IBM Cloud Network Load Balancer — Routing Mode](/docs/vpc?topic=vpc-nlb-vs-elb)
