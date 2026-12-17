@@ -9,23 +9,16 @@ keywords: # Not typically populated
 
 subcollection: pattern-powervs-internet-access-nlb
 
-# The release that the reference architecture describes
-version: 1.0
-
 content-type: reference-architecture
 
-
-production: false
 
 ---
 
 {{site.data.keyword.attribute-definition-list}}
 
-
-
 # Architecture Summary
 {: #architecture}
-
+{: toc-content-type="reference-architecture"}
 
 Before beginning this deployment, the following resources must already exist:
 •	IBM Cloud PowerVS workspace (provisioned in the target region)
@@ -34,7 +27,6 @@ This deployment covers two traffic directions:
 
 ## Outbound (Egress)
 {: #egress_traffic}
-
 
 
 ![Outbound (Egress) traffic](/images/outbound.png "Egress architecture"){: caption="Egress architecture" caption-side="bottom"}{: external download="outbound.svg"}

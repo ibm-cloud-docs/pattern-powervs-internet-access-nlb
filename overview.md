@@ -8,7 +8,6 @@ keywords:
 
 subcollection: pattern-powervs-internet-access-nlb
 
-content-type: reference-architecture
 
 ---
 
