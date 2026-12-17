@@ -3,7 +3,7 @@
 
 copyright:
   years: 2026
-lastupdated: "2026-04-02"
+lastupdated: "2026-12-17"
 
 keywords: # Not typically populated
 
@@ -19,15 +19,12 @@ production: false
 
 ---
 
-
 {{site.data.keyword.attribute-definition-list}}
 
 
 
 # Architecture Summary
 {: #architecture}
-{: toc-content-type="reference-architecture"}
-
 
 
 Before beginning this deployment, the following resources must already exist:
